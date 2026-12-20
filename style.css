@@ -1,0 +1,1135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f5f0;
+}
+
+/* Header asosiy uslubi */
+.site-header {
+  background-color: #6B0D1B; /* Logotip foni kabi to'q olcha */
+  color: #FBF3E4;
+  width: 100%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 14px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* Logotip qismi */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #FBF3E4;
+}
+
+.pixel-logo {
+  width: 38px;
+  height: 41px;
+  shape-rendering: crispEdges; /* Piksellar tiniq chiqishi uchun */
+}
+
+.logo-text {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.logo-text span {
+  color: #E89B3C; /* Oltinrang aksent */
+  font-weight: 500;
+}
+
+/* Navigatsiya */
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #FBF3E4;
+  font-size: 15px;
+  font-weight: 500;
+  opacity: 0.85;
+  transition: color 0.25s ease, opacity 0.25s ease;
+  position: relative;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #E89B3C;
+  opacity: 1;
+}
+
+/* Tugma */
+.btn-order {
+  display: inline-block;
+  background-color: #E89B3C;
+  color: #4A0711;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.btn-order:hover {
+  background-color: #f3ac52;
+  transform: translateY(-1px);
+}
+
+/* Telefon ekranlari uchun moslashuv (Responsive) */
+@media (max-width: 768px) {
+  .header-container {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-menu {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding-top: 8px;
+    border-top: 1px solid rgba(251, 243, 228, 0.15);
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', 'Segoe UI', Tahoma, sans-serif;
+  background-color: #5c0a17;
+  color: #FBF3E4;
+}
+
+/* Hero asosiy qismi (mayda katakcha fon bilan) */
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 60px 24px;
+  background-color: #630b19;
+  background-image:
+    linear-gradient(to right, rgba(251, 243, 228, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(251, 243, 228, 0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.hero-container {
+  max-width: 1160px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+/* Chap taraf */
+.hero-content {
+  flex: 1.15;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  color: #E89B3C;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+}
+
+.badge-square {
+  width: 8px;
+  height: 8px;
+  background-color: #E89B3C;
+  display: inline-block;
+}
+
+.hero-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 56px;
+  line-height: 1.12;
+  font-weight: 700;
+  color: #FBF3E4;
+  margin-bottom: 24px;
+}
+
+.hero-title .accent {
+  color: #E89B3C;
+}
+
+.hero-desc {
+  font-size: 18px;
+  line-height: 1.65;
+  color: rgba(251, 243, 228, 0.85);
+  max-width: 520px;
+  margin-bottom: 34px;
+}
+
+/* Tugmalar */
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 42px;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #E89B3C;
+  color: #2b060c;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 15px 28px;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(232, 155, 60, 0.25);
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: #f3ac52;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: transparent;
+  color: #FBF3E4;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 14px 26px;
+  border: 1px solid rgba(251, 243, 228, 0.35);
+  border-radius: 10px;
+  transition: border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.btn-outline:hover {
+  border-color: #E89B3C;
+  background-color: rgba(232, 155, 60, 0.08);
+}
+
+/* Chiziq */
+.hero-divider {
+  width: 100%;
+  height: 1px;
+  background-color: rgba(251, 243, 228, 0.16);
+  margin-bottom: 28px;
+}
+
+/* Statistika */
+.hero-stats {
+  display: flex;
+  align-items: flex-start;
+  gap: 44px;
+  flex-wrap: wrap;
+}
+
+.stat-number {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: #E89B3C;
+  margin-bottom: 4px;
+}
+
+.stat-label {
+  font-size: 13px;
+  color: rgba(251, 243, 228, 0.72);
+}
+
+/* O'ng taraf: Logotip kartasi */
+.hero-card-wrapper {
+  flex: 0.85;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-logo-card {
+  width: 100%;
+  max-width: 400px;
+  background-color: #460510;
+  border: 1px solid rgba(251, 243, 228, 0.14);
+  border-radius: 24px;
+  padding: 50px 36px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+}
+
+.hero-pixel-logo {
+  width: 195px;
+  height: 210px;
+  shape-rendering: crispEdges;
+  margin-bottom: 28px;
+}
+
+.card-pill {
+  background-color: #E89B3C;
+  color: #2b060c;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 8px 20px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+}
+
+.card-caption {
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgba(251, 243, 228, 0.75);
+  max-width: 240px;
+}
+
+/* Telefon va planshet ekranlari uchun */
+@media (max-width: 900px) {
+  .hero-container {
+    flex-direction: column;
+    text-align: left;
+    gap: 48px;
+  }
+
+  .hero-title {
+    font-size: 40px;
+  }
+
+  .hero-card-wrapper {
+    width: 100%;
+  }
+}
+
+/* Menyu qismi */
+.menu-section {
+  background-color: #4a0612;
+  padding: 60px 24px 80px;
+}
+
+.menu-container {
+  max-width: 1160px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+/* Karta asosiy ko'rinishi */
+.menu-card {
+  background-color: #630b19;
+  border: 1px solid rgba(251, 243, 228, 0.16);
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.menu-card:hover,
+.menu-card.active {
+  border-color: #E89B3C;
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Karta tepa qismi (belgi va rasm) */
+.card-top {
+  background-color: #4a0612;
+  padding: 20px 22px 34px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-bottom: 1px solid rgba(232, 155, 60, 0.28);
+}
+
+.category-badge {
+  align-self: flex-start;
+  background-color: #2f030b;
+  color: #E89B3C;
+  border: 1px solid rgba(232, 155, 60, 0.28);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 8px;
+  margin-bottom: 18px;
+}
+
+.food-icon {
+  font-size: 74px;
+  line-height: 1;
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.35));
+}
+
+/* Karta pastki (matn) qismi */
+.card-body {
+  padding: 24px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.food-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #FBF3E4;
+  margin-bottom: 12px;
+}
+
+.food-desc {
+  font-size: 14px;
+  line-height: 1.55;
+  color: rgba(251, 243, 228, 0.8);
+  margin-bottom: 22px;
+  flex: 1;
+}
+
+/* Uziq chiziq */
+.card-dashed-line {
+  width: 100%;
+  border-top: 1px dashed rgba(251, 243, 228, 0.22);
+  margin-bottom: 18px;
+}
+
+/* Narx va tugma qismi */
+.card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.food-price {
+  font-size: 20px;
+  font-weight: 700;
+  color: #E89B3C;
+  line-height: 1.25;
+}
+
+.btn-add-cart {
+  background-color: #E89B3C;
+  color: #2b060c;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 24px;
+  font-family: 'Inter', 'Segoe UI', Tahoma, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.25;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-add-cart:hover {
+  background-color: #f3ac52;
+  transform: translateY(-1px);
+}
+
+/* Planshet va telefon ekranlari uchun */
+@media (max-width: 900px) {
+  .menu-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .menu-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Karta tepa qismi (rasm uchun ixcham konteyner) */
+.card-top {
+  background-color: #4a0612;
+  padding: 0;                 /* Bo'sh joylarni olib tashladik */
+  height: 220px;              /* Karta cho'zilib ketmasligi uchun aniq balandlik */
+  position: relative;         /* Badge rasm ustida turishi uchun */
+  overflow: hidden;
+  border-bottom: 1px solid rgba(232, 155, 60, 0.28);
+}
+
+/* Rasmning o'zi */
+.card-top img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;          /* Rasmni kesmasdan/cho'zmasdan to'ldiradi */
+  object-position: center;
+  display: block;
+}
+
+/* "Milliy taomlar" yozuvi rasmning usti chap burchagida */
+.category-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 2;
+  background-color: rgba(47, 3, 11, 0.85);
+  backdrop-filter: blur(4px);
+  color: #E89B3C;
+  border: 1px solid rgba(232, 155, 60, 0.35);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 8px;
+}
+
+.menu-heading {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 36px;
+  font-weight: 700;
+  color: #E89B3C; /* Rizq delivery oltinrang-sariq aksenti */
+  text-align: center;
+  margin: 0 auto 36px;
+  width: 100%;
+  letter-spacing: 0.4px;
+}
+
+/* Qanday yetkazib beramiz? секция */
+.process-section {
+  background-color: #3a040d;
+  padding: 80px 24px;
+  color: #FBF3E4;
+}
+
+.process-container {
+  max-width: 1160px;
+  margin: 0 auto;
+}
+
+.process-header {
+  text-align: center;
+  margin-bottom: 46px;
+}
+
+.process-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  color: #E89B3C;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.process-square {
+  width: 8px;
+  height: 8px;
+  background-color: #E89B3C;
+  display: inline-block;
+}
+
+.process-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 46px;
+  font-weight: 700;
+  color: #FBF3E4;
+  margin-bottom: 14px;
+  line-height: 1.15;
+}
+
+.process-subtitle {
+  font-size: 17px;
+  color: rgba(251, 243, 228, 0.78);
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+
+.process-card {
+  background-color: #5b0916;
+  border: 1px solid rgba(251, 243, 228, 0.16);
+  border-radius: 18px;
+  padding: 40px 30px;
+  text-align: center;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.process-card:hover {
+  border-color: #E89B3C;
+  transform: translateY(-4px);
+}
+
+.process-number {
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 24px;
+  border-radius: 50%;
+  background-color: #E89B3C;
+  color: #2b060c;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 24px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.process-card-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #FBF3E4;
+  margin-bottom: 14px;
+}
+
+.process-card-desc {
+  font-size: 15px;
+  line-height: 1.65;
+  color: rgba(251, 243, 228, 0.82);
+}
+
+@media (max-width: 900px) {
+  .process-title {
+    font-size: 36px;
+  }
+
+  .process-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Banner qismi */
+.delivery-banner-section {
+  background-color: #3a040d;
+  padding: 10px 24px 70px;
+}
+
+.delivery-banner {
+  max-width: 1160px;
+  margin: 0 auto;
+  background-color: #5b0916;
+  border: 1px solid rgba(251, 243, 228, 0.16);
+  border-radius: 18px;
+  padding: 30px 38px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.banner-title {
+  font-family: 'Inter', 'Segoe UI', Tahoma, sans-serif;
+  font-size: 21px;
+  font-weight: 700;
+  color: #E89B3C;
+  margin-bottom: 10px;
+}
+
+.banner-desc {
+  font-size: 16px;
+  color: rgba(251, 243, 228, 0.85);
+}
+
+.banner-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #E89B3C;
+  color: #2b060c;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 15px 30px;
+  border-radius: 10px;
+  white-space: nowrap;
+  box-shadow: 0 6px 22px rgba(232, 155, 60, 0.3);
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.banner-btn:hover {
+  background-color: #f3ac52;
+  transform: translateY(-2px);
+}
+
+/* Telefon ekranlari uchun */
+@media (max-width: 768px) {
+  .delivery-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px;
+  }
+
+  .banner-btn {
+    width: 100%;
+  }
+}
+
+/* Mijozlarimiz fikri bo'limi */
+.reviews-section {
+  background-color: #3a040d;
+  padding: 70px 24px 90px;
+  color: #FBF3E4;
+}
+
+.reviews-container {
+  max-width: 1160px;
+  margin: 0 auto;
+}
+
+.reviews-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.reviews-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  color: #E89B3C;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.reviews-square {
+  width: 8px;
+  height: 8px;
+  background-color: #E89B3C;
+  display: inline-block;
+}
+
+.reviews-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 46px;
+  font-weight: 700;
+  color: #FBF3E4;
+  margin-bottom: 14px;
+  line-height: 1.15;
+}
+
+.reviews-subtitle {
+  font-size: 17px;
+  color: rgba(251, 243, 228, 0.78);
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+
+.review-card {
+  background-color: #5b0916;
+  border: 1px solid rgba(251, 243, 228, 0.14);
+  border-radius: 18px;
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.review-card:hover {
+  border-color: #E89B3C;
+  transform: translateY(-4px);
+}
+
+.review-stars {
+  color: #E89B3C;
+  font-size: 18px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.review-text {
+  font-size: 15.5px;
+  font-style: italic;
+  line-height: 1.65;
+  color: rgba(251, 243, 228, 0.9);
+  margin-bottom: 28px;
+  flex: 1;
+}
+
+.review-author {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.author-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: #E89B3C;
+  color: #2b060c;
+  font-size: 18px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.author-name {
+  font-size: 16px;
+  font-weight: 700;
+  color: #FBF3E4;
+  margin-bottom: 2px;
+}
+
+.author-location {
+  font-size: 13px;
+  color: rgba(251, 243, 228, 0.72);
+}
+
+/* Planshet va telefon ekranlari uchun */
+@media (max-width: 900px) {
+  .reviews-title {
+    font-size: 36px;
+  }
+
+  .reviews-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Aloqa va Buyurtma bo'limi */
+.contact-section {
+  background-color: #460510;
+  padding: 84px 24px;
+  color: #FBF3E4;
+}
+
+.contact-container {
+  max-width: 1160px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 56px;
+  align-items: start;
+}
+
+/* Chap taraf */
+.contact-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  color: #E89B3C;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.contact-square {
+  width: 8px;
+  height: 8px;
+  background-color: #E89B3C;
+  display: inline-block;
+}
+
+.contact-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 46px;
+  font-weight: 700;
+  color: #FBF3E4;
+  margin-bottom: 16px;
+  line-height: 1.15;
+}
+
+.contact-subtitle {
+  font-size: 17px;
+  line-height: 1.6;
+  color: rgba(251, 243, 228, 0.78);
+  margin-bottom: 34px;
+  max-width: 440px;
+}
+
+.contact-items {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.contact-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background-color: #630b19;
+  border: 1px solid rgba(232, 155, 60, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.contact-label {
+  font-size: 14px;
+  font-weight: 700;
+  color: #FBF3E4;
+  margin-bottom: 3px;
+}
+
+.contact-value {
+  font-size: 15px;
+  color: rgba(251, 243, 228, 0.78);
+  text-decoration: none;
+}
+
+.contact-link {
+  color: #E89B3C;
+  font-weight: 600;
+}
+
+.contact-link:hover {
+  text-decoration: underline;
+}
+
+/* O'ng taraf: Forma */
+.contact-form {
+  background-color: #630b19;
+  border: 1px solid rgba(232, 155, 60, 0.32);
+  border-radius: 20px;
+  padding: 36px 34px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #FBF3E4;
+  margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  background-color: #3a040d;
+  border: 1px solid rgba(251, 243, 228, 0.16);
+  border-radius: 10px;
+  padding: 13px 16px;
+  font-family: 'Inter', 'Segoe UI', Tahoma, sans-serif;
+  font-size: 15px;
+  color: #FBF3E4;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: rgba(251, 243, 228, 0.42);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #E89B3C;
+  box-shadow: 0 0 0 3px rgba(232, 155, 60, 0.16);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 112px;
+}
+
+.btn-submit {
+  width: 100%;
+  background-color: #E89B3C;
+  color: #2b060c;
+  border: none;
+  border-radius: 10px;
+  padding: 15px 24px;
+  font-family: 'Inter', 'Segoe UI', Tahoma, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(232, 155, 60, 0.25);
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.btn-submit:hover {
+  background-color: #f3ac52;
+  transform: translateY(-1px);
+}
+
+/* Telefon va planshet ekranlari uchun */
+@media (max-width: 900px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+
+  .contact-title {
+    font-size: 36px;
+  }
+
+  .contact-form {
+    padding: 26px 20px;
+  }
+}
+
+/* Footer qismi */
+.site-footer {
+  background-color: #2b040a;
+  color: #FBF3E4;
+  padding: 64px 24px 32px;
+  border-top: 1px solid rgba(251, 243, 228, 0.08);
+}
+
+.footer-container {
+  max-width: 1160px;
+  margin: 0 auto;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 48px;
+  margin-bottom: 48px;
+}
+
+/* 1-ustun: Logotip */
+.footer-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  margin-bottom: 18px;
+}
+
+.footer-pixel-logo {
+  width: 34px;
+  height: 36px;
+  shape-rendering: crispEdges;
+}
+
+.footer-logo-text {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #FBF3E4;
+}
+
+.footer-logo-text span {
+  font-family: 'Inter', 'Segoe UI', Tahoma, sans-serif;
+  color: #E89B3C;
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.footer-desc {
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: rgba(251, 243, 228, 0.72);
+  max-width: 320px;
+}
+
+/* 2 va 3-ustunlar */
+.footer-heading {
+  font-size: 16px;
+  font-weight: 700;
+  color: #E89B3C;
+  margin-bottom: 18px;
+}
+
+.footer-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-links li,
+.footer-links a {
+  font-size: 14.5px;
+  color: rgba(251, 243, 228, 0.78);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: #E89B3C;
+}
+
+/* Chiziq */
+.footer-divider {
+  width: 100%;
+  height: 1px;
+  background-color: rgba(251, 243, 228, 0.14);
+  margin-bottom: 24px;
+}
+
+/* Eng pastki qator */
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 13.5px;
+  color: rgba(251, 243, 228, 0.65);
+}
+
+/* Planshet va telefon ekranlari uchun */
+@media (max-width: 768px) {
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
